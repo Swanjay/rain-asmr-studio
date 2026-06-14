@@ -1,4 +1,4 @@
-import { useState, useCallback, useMemo, useRef, useEffect } from 'react';
+import { useState, useCallback, useMemo, useRef } from 'react';
 import { CloudRain, Sparkles, Layers, Shuffle, RotateCcw, Copy, Check, ChevronDown, ChevronUp, Droplets } from 'lucide-react';
 import type { TabMode, GeneratorConfig, GeneratedPrompt } from './lib/types';
 import { PRESETS, MOODS, VISUAL_STYLES, RAIN_INTENSITIES, TIMES, CAMERA_SHOTS, LIGHTINGS, DURATIONS, ASPECT_RATIOS, ENGINES, SOUNDS, DETAILS, REFINEMENTS } from './lib/options';

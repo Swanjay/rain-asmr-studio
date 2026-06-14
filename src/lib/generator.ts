@@ -80,8 +80,8 @@ export function generateVariations(cfg: GeneratorConfig, count: number = 5): Gen
       visualStyle: styles[i % styles.length].value,
       cameraShot: cameras[i % cameras.length].value,
       lighting: lights[i % lights.length].value,
-      sounds: cfg.sounds.length > 0 ? pickRandom(soundsAll, 2 + i % 2) : cfg.sounds,
-      details: cfg.details.length > 0 ? pickRandom(detailsAll, 3 + i % 3) : cfg.details,
+      sounds: cfg.sounds.length > 0 ? pickRandom(soundsAll, 2 + i % 2).map(s => s.value) : cfg.sounds,
+      details: cfg.details.length > 0 ? pickRandom(detailsAll, 3 + i % 3).map(d => d.value) : cfg.details,
     };
 
     variations.push({
